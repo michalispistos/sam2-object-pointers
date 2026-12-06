@@ -1,0 +1,13 @@
+public_data/**
+!public_data/**/
+!public_data/**/*.pkl
+**/__pycache__/*
+**/.ipynb_checkpoints
+model/src/modeling/sam2/checkpoints/**
+model/ckpts
+model/trainer_ckpts
+model/src/train_scripts
+*.ipynb
+private_data
+/outputs/
+/baselines/dinov3/
